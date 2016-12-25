@@ -15,7 +15,7 @@ Go to EDIT ACCOUNT-->SIGNING KEYS and then enter certificate and keystore passwo
 Go to APPS enter the link of our repository (https://github.com/THE-ENGLISH-SCHOOL-OF-KYRENIA/TSL.git) and click pull button. Then press ready to build
 <br><br>
 <b>Step 5:</b><br>
-Select the key![](https://1drv.ms/i/s!ApvEzCIJvTTplzm6W2pzMTRsEO3D)
+Select the key![](https://s28.postimg.org/xfq5803a5/key.jpg)
 
 
 
