@@ -2,8 +2,8 @@
 <br><br>
 Using Github can be quite challenging at the beginning but once you acquired the basic knowledge you realise that it is a very powerful and irreplaceable tool in programming. We created these set of instructions in order to make your transition to GIT community as smooth as it is only possible.
 <br><br>
-<h2>Windows</h2><br>
-<b>Initial setup<b>
+<b>Windows</b><br>
+<b>Initial setup</b>
 <br><br>
 Step 1: Download Git from here - <a href = "https://git-scm.com/downloads">https://git-scm.com/downloads</a><br>
 Step 2: Type Git Bash in Cortana and open it. Yes it is a terminal but don't be scared by it<br>
