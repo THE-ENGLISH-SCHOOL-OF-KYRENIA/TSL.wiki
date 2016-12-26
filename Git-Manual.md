@@ -2,7 +2,7 @@
 <br><br>
 Using Github can be quite challenging at the beginning but once you acquired the basic knowledge you realise that it is a very powerful and irreplaceable tool in programming. We created these set of instructions in order to make your transition to GIT community as smooth as it is only possible.
 <br><br>
-<b>Windows</b><br>
+<h3>Windows</h3><br>
 <b>Initial setup</b>
 <br><br>
 Step 1: Download Git from here - <a href = "https://git-scm.com/downloads">https://git-scm.com/downloads</a><br>
