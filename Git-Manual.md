@@ -1,4 +1,4 @@
-<h1>How do I use Github?</h1>
+<h3>How do I use Github?</h3>
 <br><br>
 Using Github can be quite challenging at the beginning but once you acquired the basic knowledge you realise that it is a very powerful and irreplaceable tool in programming. We created these set of instructions in order to make your transition to GIT community as smooth as it is only possible.
 <br><br>
