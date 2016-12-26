@@ -13,7 +13,7 @@ Hurrah!!!! Now you have the project on your computer and you can play with it as
 
 <b>Uploading changes</b>
 <br><br>
-In order to upload your version of the code to our repository, you need to make sure that you are a collaborator email us at eskplaystore@gmail.com and include your GitHub login along with the short description of your incentives to join the project. <br>
+In order to upload your version of the code to our repository, you need to make sure that you are a collaborator email us at eskplaystore@gmail.com and include your GitHub login along with the short description of your incentives to join the project. <br><br>
 Step 1: Open Git Bash and type "cd Desktop/TSL" <br>
 Step 2: type "git status". This provides you with the list of files you changed.<br>
 Step 3: If want to upload all of the files, type "git add -A" if only some of them "git add myfile.something"<br>
