@@ -23,5 +23,5 @@ Step 5: Type "git push" and then write your login and password, take into the co
 <br><br>
 <b>Downloading the latest version</b><br><br>
 Step 1: Open Git Bash and type "cd Desktop/TSL" <br>
-Step 2: "git pull"
+Step 2: type "git pull"
 
