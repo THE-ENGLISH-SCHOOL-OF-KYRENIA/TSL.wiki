@@ -17,7 +17,7 @@ In order to upload your version of the code to our repository, you need to make 
 Step 1: Open Git Bash and type "cd Desktop/TSL" <br>
 Step 2: type "git status". This provides you with the list of files you changed.<br>
 Step 3: If you want to upload all of the files, type "git add -A" if only some of them type "git add myfile.something"<br>
-Step 4: This is the most important part; you need to tell others what exactly you have changed in each file so that other team members won't be confused: 'git commit -m "random comment" myfile.something' or if you want to apply change to all of the files type 'git commit -m "random comment"'<br>
+Step 4: This is the most important part; you need to tell others what exactly you have changed in each file so that other team members won't be confused: 'git commit -m "random comment" myfile.something' or if you want to apply change to all of the files type 'git commit -m "random comment"'. If you have a long comment and want to have a headline and then a long description then type'git commit -m "Random headline" -m "Random content."' <br>
 Step 5: Type "git push" and then write your login and password, take into the consideration that the latter won't be shown while you will be typing it.
 
 <br><br>
